@@ -1,6 +1,6 @@
 ---
 name: wave-ask
-description: Responde preguntas de negocio en lenguaje natural sobre los modelos de Wave. Cubre tres modos según la forma de la pregunta - cerrado (un número puntual), comparativo (tendencias, top-N, variaciones, outliers) y prescriptivo (recomendaciones accionables priorizadas). Úsalo cuando el usuario pregunte "cuánto vendí", "compará Q1 vs Q1", "dame el top 10", "qué pasó con X métrica", "dónde debería enfocar", "qué oportunidades hay", o cualquier consulta sobre sus datos.
+description: Responde preguntas de negocio en lenguaje natural sobre los modelos de Wave. Cubre tres modos según la forma de la pregunta - cerrado (un número puntual), comparativo (tendencias, top-N, variaciones, outliers) y prescriptivo (recomendaciones accionables priorizadas). Úsalo cuando el usuario pregunte "cuánto vendí", "compara Q1 vs Q1", "dame el top 10", "qué pasó con X métrica", "dónde debería enfocar", "qué oportunidades hay", o cualquier consulta sobre sus datos.
 metadata:
   mcp-server: wave-client
   icon: icon.png
@@ -74,7 +74,7 @@ Antes de cualquier query, clasifica la pregunta por su **shape**, no por el domi
 | Shape de la pregunta | Modo | Ejemplo |
 |---|---|---|
 | "¿Cuánto X?" / "¿Cuántos Y?" / valor puntual sin baseline implícito | **Cerrado** | "¿Cuánto vendí en marzo?" — retail. "¿Cuántas inscripciones hubo este semestre?" — educación. |
-| "Compará X vs Y" / "top N" / "qué cambió" / "tendencia" / "mejor / peor" / "outlier" | **Comparativo** | "Compará la ocupación de Q1 vs Q1 2025" — hospitalidad. "Top 10 sensores con más fallas el último mes" — IoT. |
+| "Compara X vs Y" / "top N" / "qué cambió" / "tendencia" / "mejor / peor" / "outlier" | **Comparativo** | "Compara la ocupación de Q1 vs Q1 2025" — hospitalidad. "Top 10 sensores con más fallas el último mes" — IoT. |
 | "¿Qué debería hacer?" / "¿Dónde enfocar?" / "recomiéndame" / "qué oportunidades" / "qué clientes en riesgo" | **Prescriptivo** | "¿Dónde debería enfocar al equipo comercial este mes?" — retail. "¿Qué cursos vale la pena expandir?" — educación. |
 
 Si la pregunta es ambigua, pregunta antes de decidir el modo: "¿Quieres solo el número, una comparación contra otro periodo, o recomendaciones de qué hacer?"
@@ -263,7 +263,7 @@ Muestra: el label oficial de la medida, su SQL base, los filtros que aplica la d
 - "¿Cómo se calcula este número?" → modo audit.
 
 **Modo comparativo:**
-- "Compará las ventas de este trimestre vs el anterior." (retail)
+- "Compara las ventas de este trimestre vs el anterior." (retail)
 - "Dame el top 10 de cursos con mayor matrícula." (educación)
 - "Muéstrame la tendencia mensual de fallas del último año." (IoT)
 - "¿Qué hotel tuvo la mayor caída de reservas vs el mes pasado?" (hospitalidad)

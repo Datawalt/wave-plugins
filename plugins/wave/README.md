@@ -61,7 +61,7 @@ Abre Claude Code y prueba alguna de estas:
 - "Compara Q1 2026 vs Q1 2025."
 - "¿Dónde debería enfocar al equipo comercial este mes?"
 
-Si tu cuenta tiene acceso a varias empresas, te pedirán especificar el subdominio (ej: `miempresa`) en la primera consulta.
+Si tu cuenta tiene acceso a varias empresas, Wave **no elige una por ti**: te pedirá el subdominio de la empresa (ej: `miempresa`) antes de responder. Puedes evitar la pregunta agregando `?domain=miempresa` al final de la URL del servidor Wave en tu `.mcp.json`.
 
 ## Soporte
 
