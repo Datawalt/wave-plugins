@@ -31,10 +31,7 @@ Wave es la capa de **inteligencia de negocio conversacional** de Datawalt. Este 
 
 | Skill | Para qué |
 |---|---|
-| **`wave-ask`** | Punto de entrada para conversación con tus datos. Tres modos según la pregunta: cerrado (un número puntual), comparativo (tendencias, top-N, variaciones, outliers) y prescriptivo (recomendaciones accionables priorizadas). |
-| **`wave-explore-data`** | Descubrir qué métricas, modelos y dashboards están disponibles. |
-
-> Post-ADR-0017 PR4 (mayo 2026): `wave-insights` y `wave-recommendation` fueron absorbidas como modos del system prompt de `wave-ask`. El plugin pasa de 4 a 2 skills.
+| **`wave-ask`** | Punto de entrada para conversación con tus datos. Cuatro modos según la pregunta: cerrado (un número puntual), comparativo (tendencias, top-N, variaciones, outliers), prescriptivo (recomendaciones accionables priorizadas) y descubrimiento (qué métricas y dashboards tienes disponibles). |
 
 ## Autenticación
 
@@ -49,7 +46,7 @@ El plugin se conecta al servidor MCP de Wave en `https://mcp.datawalt.app` y aut
 Una vez instalado, valida:
 
 - `/mcp` debe listar el conector **Wave**.
-- `/skill` debe listar `wave-ask` y `wave-explore-data` (post-ADR-0017 PR4).
+- `/skill` debe listar `wave-ask`.
 
 ## Primera consulta
 
