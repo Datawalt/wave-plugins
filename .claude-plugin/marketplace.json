@@ -5,13 +5,13 @@
     "url": "https://datawalt.cl"
   },
   "metadata": {
-    "description": "Marketplace público de Datawalt para clientes finales: plugin Wave BI (read-only). El analyst se distribuye sólo internamente.",
-    "version": "2.7.0"
+    "description": "Marketplace público de Datawalt para clientes finales: plugin Wave BI. Lo que puedes hacer sale de tu rol en la empresa. El analyst se distribuye sólo internamente.",
+    "version": "2.8.0"
   },
   "plugins": [
     {
       "name": "wave",
-      "description": "Wave BI cliente — pregunta a tus datos en lenguaje natural, descubre métricas, analiza tendencias y recibe recomendaciones accionables. Read-only.",
+      "description": "Wave BI — pregunta a tus datos en lenguaje natural, descubre métricas, analiza tendencias, recibe recomendaciones accionables y lee tus tableros publicados; y con el rol adecuado, crea tableros y Data Apps, modela tu warehouse y administra Wave en tu empresa. El alcance sale de tu rol.",
       "source": "./plugins/wave"
     }
   ]

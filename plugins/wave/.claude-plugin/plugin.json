@@ -1,8 +1,8 @@
 {
   "name": "wave",
   "displayName": "Wave — BI conversacional de Datawalt",
-  "version": "3.0.0",
-  "description": "Wave by Datawalt: pregúntale a tus datos en lenguaje natural. Métricas reales de tu empresa, comparaciones de períodos, tendencias y recomendaciones accionables. Solo lectura, listo en segundos.",
+  "version": "4.0.0",
+  "description": "Wave by Datawalt: pregúntale a tus datos en lenguaje natural y, con el rol adecuado, construye con ellos. Métricas reales de tu empresa, comparaciones, tendencias y recomendaciones; y para quien tiene permiso, tableros y Data Apps (wave-build), el modelo (wave-model), un modelo nuevo desde el warehouse (wave-modelar-warehouse) y la administración de Wave (wave-admin). El alcance sale de tu rol, no del plugin.",
   "icon": "icon.png",
   "author": {
     "name": "Datawalt",
